@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>panel Admin</title>
+    <link rel="stylesheet" href="assets/lab/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/lab/icons-1.13.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="motherCont">
+        <header>
+            <div class="headerCont">
+                <div class="aval d-sm-flex">
+                    <h4>panel Admin</h4>
+                    <button type="button" class="btn-header" data-bs-toggle="modal" data-bs-target="#staticBackdrop"><i class="bi bi-search"></i></button>
+                </div>
+                <div class="contInput d-sm-flex">
+                    <div class="inputAItem">
+                        <input type="text" id="getItem" placeholder="inter your item">
+                        <button type="button" id="sabt"><i class="bi bi-plus"></i></button>
+                    </div>
+                </div>
+                <div class="dovom d-sm-flex">
+                    <div style="display: flex; align-items: center; gap: 10px; padding-top: 10px;">
+                        <p>تعداد کالا :</p>
+                        <p id="conproduct">0</p>
+                    </div>
+                </div>
+                <button type="button" class="btn-header d-sm-none" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </header>
+        <!-- منو کناری -->
+        <div class="makh offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">panel Admin</h5>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="makh-cont">
+                    <p>تعداد کالا :</p>
+                    <p id="conproduct2">0</p>
+                </div>
+                <div class="dropdown mt-3">
+                    <div class="makh-inputAItem">
+                        <input type="text" id="getItem2" placeholder="inter your item">
+                        <button type="button" id="sabt2"><i class="bi bi-plus"></i></button>
+                    </div>
+                    <div class="makh-btnCont mt-3">
+                        <button type="button" class="makh-btn" id="openSearch">search</button>
+                        <button type="button" class="makh-btn-color" data-bs-dismiss="offcanvas" aria-label="Close">Exit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- مودال سرچ -->
+        <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="makh modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="staticBackdropLabel">Search</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="makh-inputAItem">
+                            <input type="text" id="searchItem" placeholder="inter your item">
+                            <button type="button" id="search"><i class="bi bi-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="p-2" id="search-cont">
+                        <div id="massageSearch">
+                            <p>داده ای وجود ندارد </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- alert -->
+         <!-- Alert Container -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div id="alertBox"></div>
+                </div>
+            </div>
+        </div>
+        <!-- نتیجه -->
+        <main>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="natigecont">
+                            <div id="massage">
+                                <img src="assets/image/Confused Coffee Mug_ No Data Found.png" alt="No Data Found">
+                            </div>
+                            <div class="natige"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="assets/lab/js/bootstrap.min.js"></script>
+    <script src="assets/js/JavaScript.js"></script>
+</body>
+</html>
