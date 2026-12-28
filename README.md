@@ -33,7 +33,7 @@ Product information is stored in the browser's LocalStorage, so the data remains
 This project uses LocalStorage to save product information in the browser. No backend or database is required.
 
 ## Live Demo
-[Project Link]
+[[Project Link](https://aligholipoor2880.github.io/panel-admin/)]
 
 ## Developer
 Ali Gholipoor
@@ -75,7 +75,7 @@ Ali Gholipoor
 در این پروژه برای ذخیره اطلاعات محصولات از LocalStorage مرورگر استفاده شده است؛ بنابراین نیازی به بک‌اند یا پایگاه داده وجود ندارد.
 
 ## پیش‌نمایش آنلاین پروژه
-[لینک پروژه]
+[[لینک پروژه](https://aligholipoor2880.github.io/panel-admin/)]
 
 ## توسعه‌دهنده
 علی قلی‌پور
